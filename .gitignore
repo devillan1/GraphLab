@@ -1,0 +1,9 @@
+# Compiled Java files
+*.class
+
+# IDE settings
+.idea/
+.vscode/
+
+# Build output
+out/
